@@ -1,0 +1,11 @@
+Package: com.linfunui.ipadmenubar
+Name: MacBar (iPadOS 顶部菜单栏)
+Version: 2.6.3
+Architecture: iphoneos-arm64
+Description: macOS-style top menu bar for iPadOS (rootless). Replaces legacy MacBar package cleanly.
+Maintainer: linfuhui272722
+Author: linfuhui272722
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Conflicts: com.linfunui.macbar
+Replaces: com.linfunui.macbar
